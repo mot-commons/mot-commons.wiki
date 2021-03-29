@@ -1,6 +1,8 @@
 追記：メールで静止画のリンク間違えてました。こっちです。https です。
 - https://file.goh.works/app-files/
 
+---
+
 透明な力たち展は，[RICOH THETA Z1](https://theta360.com/ja/about/theta/z1.html) で360°映像を撮影していただきました．（会場構成の都合上，全員分が撮られたかは分かりません）  
 このページでは，記録データの扱いについて簡単に書きます．
 
