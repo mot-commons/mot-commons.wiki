@@ -110,6 +110,7 @@ THETAから抜いた後に編集されたJPGファイルを，美術館と各作
 
 #### 360度パノラマ写真の底辺に写った三脚スタンドや撮影人物を消す方法 – Adobe Photoshop
 - https://github.com/mot-commons/mot-commons/discussions/7
+    - 久保さんのご提供 
 
 #### Google StreetviewやMatterportのような，360°コンテンツをウェブページ上で公開できます．展覧会の空間をまるごと仮想的に残せます．
 
