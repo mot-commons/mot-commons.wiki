@@ -1,8 +1,4 @@
-3/31追記：下記「太陽光フィルタ」の閲覧権限を修正しました．
-
----
-
-透明な力たち展は，[RICOH THETA Z1](https://theta360.com/ja/about/theta/z1.html) で360°映像を撮影していただきました．（会場構成の都合上，全員分が撮られたかは分かりません）  
+透明な力たち展は，[RICOH THETA Z1](https://theta360.com/ja/about/theta/z1.html) で360°映像を撮影していただきました．
 このページでは，記録データの扱いについて簡単に書きます．
 
 360°記録とは，THETAの場合は二つの魚眼レンズで撮影した全球映像を展開した，普通の平面の動画や静止画データです．それを再生ソフト側で360°に変換して表示します．  
@@ -108,9 +104,11 @@ THETAから抜いた後に編集されたJPGファイルを，美術館と各作
 
 ### データの編集と公開
 
-#### 360度パノラマ写真の底辺に写った三脚スタンドや撮影人物を消す方法 – Adobe Photoshop
+#### 360度パノラマ写真の底辺に写った三脚スタンドや撮影人物を消す方法
 - https://github.com/mot-commons/mot-commons/discussions/7
-    - 久保さんのご提供 
+    - Photoshop の場合．（久保さんのご提供情報
+- https://community.theta360.guide/t/removing-tripod-in-affinity-photo/1619
+    - Affinity Photo の場合 (Layer/Live Projectionで投影方法を変えてスタンドを消し，投影方法を戻してJPGを書き出す）
 
 #### Google StreetviewやMatterportのような，360°コンテンツをウェブページ上で公開できます．展覧会の空間をまるごと仮想的に残せます．
 
